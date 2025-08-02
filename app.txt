@@ -1,0 +1,33 @@
+import { useRef, useState } from 'react'
+import reactLogo from './assets/react.svg'
+import viteLogo from '/vite.svg'
+import './App.css'
+import Prenium from './components/Prenium/prenium'
+import Header from './components/Header/header'
+import Explore from './components/Explore/explore'
+import Product from './components/Product/product'
+import Developer from './components/Developer/developer'
+
+function App() {
+  const [count, setCount] = useState(0)
+  let header=useRef[null]
+  let explore=useRef[null]
+  let product=useRef[null]
+  let developer=useRef[null]
+  let prenium=useRef[null]
+  const scrollToSection = (ref) => {
+    ref.current?.scrollIntoView({ behavior: "smooth" });
+  };
+
+  return (
+    <div>
+      <Header/>
+      <Product/>
+      <Explore/>
+      <Developer/>
+      <Prenium/>
+    </div>
+  )
+}
+
+export default App
